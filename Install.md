@@ -41,7 +41,7 @@ server {
     }
 }
 ```
-### 后端集群
+#### 后端集群
 ```
 # oa配置的负载均衡
 upstream team-oa-list{
